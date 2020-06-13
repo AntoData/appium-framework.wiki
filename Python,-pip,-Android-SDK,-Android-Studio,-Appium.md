@@ -11,6 +11,8 @@ C:\Users\ingov\AppData\Local\Android\Sdk\emulator
 
 3. Clone this project to a folder
 
-4. Open a command prompt, go to the folder where this project was cloned, execute:
-pip3 install -r requirements.txt
+4. Open a command prompt, go to the folder where this project was cloned, execute: 
+
+`pip3 install -r requirements.txt`
+
 All the Python modules and libraries needed for this project will have been installed. Now your environment is ready.
