@@ -20,5 +20,6 @@ Otherwise, we will look for the file with the same name of our child class (the 
 
 6. It provides a class attribute called video_recorder that using the class in [desktopBrowserRecorder.py](https://github.com/AntoData/appium-framework/blob/master/videoRecorder/videoRecorder/desktopBrowserRecorder.py) allows us to start recording our session to create a video and stop it using the methods provided for it.
 
-So we will have to create our custom made classes extending this abstract class, writing a constructor that class to the constructor of its super class and writing methods that using our webdriver, methods in attribute selector... interact with our application. For instance, this class:
+So we will have to create our custom made classes extending this abstract class, writing a constructor that calls to the constructor of its super class and writing methods that using our webdriver, methods in attribute selector... interact with our application. For instance, this [class](https://github.com/AntoData/appium-framework/blob/master/app_window_objects/calculatormainapp.py). 
+
 NOTE: Only the class for the first window will need the JSON file, for the other objects we must pass the driver as a parameter to the constructor
