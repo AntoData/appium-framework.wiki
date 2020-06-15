@@ -9,3 +9,5 @@ Here we will explain how this framework works and how to use it step by step:
 3. [App window classes](https://github.com/AntoData/appium-framework/wiki/App-window-classes) -> These are the classes where we write the methods that interact with the app using xpaths, ids and the webdriver
 
 4. [Test Suite Classes](https://github.com/AntoData/appium-framework/wiki/Test-Suite-Classes) -> These are the classes where we use the classes and method created in the path above to compose test inside methods and together form these classes that represent test suites
+
+5. [Schedule Tests](https://github.com/AntoData/appium-framework/wiki/Schedule-Tests) -> Set this project up so you can tell which order and which device each test must be executed in
