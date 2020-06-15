@@ -18,7 +18,9 @@ Otherwise, we will look for the file with the same name of our child class (the 
 
 5. Also these methods, provide a feature where we create a folder for our current webdriver-appium session in folder [screenshots](https://github.com/AntoData/appium-framework/tree/master/screenshots) and every time we use one of these find methods, we will take a screenshot a save it as a png file in that session folder. Also we can use a method provided in that attribute locators to take screenshots at any point and save them in the same folder.
 
-6. It provides a class attribute called video_recorder that using the class in [desktopBrowserRecorder.py](https://github.com/AntoData/appium-framework/blob/master/videoRecorder/videoRecorder/desktopBrowserRecorder.py) allows us to start recording our session to create a video and stop it using the methods provided for it.
+6. It provides a class attribute called video_recorder that using the class in [desktopBrowserRecorder.py](https://github.com/AntoData/appium-framework/blob/master/videoRecorder/videoRecorder/desktopBrowserRecorder.py) allows us to start recording our session to create a video and stop it using the methods provided for it. When creating an object that extends this class, the recording session will start by default
+
+7. Method destroy: This method will stop our current recording session and quit our webdriver, in fact destroy our object
 
 So we will have to create our custom made classes extending this abstract class, writing a constructor that calls to the constructor of its super class and writing methods that using our webdriver, methods in attribute selector... interact with our application. For instance, this [class](https://github.com/AntoData/appium-framework/blob/master/app_window_objects/calculatormainapp.py). 
 
