@@ -44,3 +44,6 @@ Now, our app will be execute and a new window will appear with the app opened. H
 These files must have the same name as the class from which there are called in folder "app_window_objects" and look like [this](https://github.com/AntoData/appium-framework/blob/master/selectors/calculatormainapp.ini):
 
 So if the app window object class is called CalculatorMainApp the file has to be called calculatormainapp.ini so our class will look for it when creating the corresponding object from that class
+
+## BITBAR:
+In case, we are using the integration with bitbar, we have to create and use a JSON file that serves as a profile, but it's a file with the same format but different capabilities. To get the JSON needed for the file, go to this [URL](https://bitbar.github.io/capabilities-creator/?Y2xvdWQuYml0YmFyLmNvbQ==) and choose your device
